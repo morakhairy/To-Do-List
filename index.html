@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="d-flex justify-content-center align-items-center min-vh-100">
+    <div
+      class="container d-flex w-100 h-100 justify-content-center align-items-center px-2"
+    >
+      <div
+        class="todo_app p-2 d-flex align-items-center flex-column g-2 text-white rounded-4"
+      >
+        <h1 class="fs-2">To-Do-App</h1>
+        <p class="Number-of-tasks">Tasks:</p>
+        <form
+          class="input-area d-flex justify-content-between align-items-center"
+        >
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Please Add New Task Here"
+            class="text-white"
+          />
+          <div class="custom-button">
+            <button
+              type="submit"
+              id="add-new-task"
+              class="d-flex align-items-center justify-content-center text-white"
+            >
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+        </form>
+        <div class="Alert">
+          <p class="existAlert text-danger d-none">
+            <i class="fa-solid fa-circle-exclamation text-danger"></i> This task
+            already exists.
+          </p>
+        </div>
+        <div
+          class="to-do-container d-flex align-items-center justify-content-center"
+        >
+          <ul id="task-list" class="task-list list-unstyled"></ul>
+        </div>
+        <div class="the_hidden_part">
+          <img src="images/empty-tasks.png" width="150px" class="m-3" />
+          <h3>Empty Tasks</h3>
+        </div>
+        <div class="complete_delete">
+          <button class="complete-btn">Complete 0</button>
+          <button class="delete-all-btn">Delete</button>
+          <button class="finish-btn">Finish</button>
+        </div>
+      </div>
+    </div>
+    <div class="success-modal" id="successModal">
+      <div class="modal-overlay"></div>
+
+      <div class="modal-box">
+        <i class="fa-regular fa-circle-check modal-icon"></i>
+
+        <h2>Congratulation</h2>
+
+        <p>Great Work You finished all your tasks.</p>
+
+        <button type="button" class="modal-close-btn">OK</button>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
